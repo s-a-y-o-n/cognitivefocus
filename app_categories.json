@@ -1,0 +1,6 @@
+{
+    "TYPING": ["Visual Studio Code", "Notepad", "Word", "Sublime Text", "PyCharm", "gedit"],
+    "READING": ["Chrome", "Firefox", "Edge", "Acrobat Reader", "Evince", "Zathura"],
+    "CODING": ["Visual Studio Code", "Sublime Text", "PyCharm", "Vim", "Neovim", "Eclipse"],
+    "COMMUNICATION": ["Slack", "Discord", "Teams", "Zoom"]
+}
